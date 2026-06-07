@@ -1,0 +1,1 @@
+n = int(input("Nhập số nguyên dương n: "))
